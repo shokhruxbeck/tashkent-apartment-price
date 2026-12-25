@@ -3,7 +3,7 @@
 End-to-end machine-learning project: collect real listings → clean them → beat a simple baseline →
 serve the model as a REST API (FastAPI) in a Docker container, with a small web form.
 
-**Live demo:** _add link after deploying_ · **API docs:** `/docs`
+**Live demo:** https://tashkent-apartment-price.onrender.com · **API docs:** `/docs`
 
 ![Predicted vs actual](docs/predicted_vs_actual.png)
 
