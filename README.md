@@ -66,7 +66,9 @@ Docker:
 docker build -t tashkent-price .
 docker run -p 8000:8000 tashkent-price
 ```
-The container reads `PORT` (default 8000), so it also runs on Render, Railway, Fly.io or a Hugging Face Docker Space (`PORT=7860`).
+The container reads `PORT` (default 8000), so it runs on any container host.
+
+**Deploy (free, ~5 min):** on [Render](https://render.com) choose *New → Blueprint*, select this repo and apply. `render.yaml` does the rest. The free plan sleeps when idle, so the first request after a pause takes about a minute.
 
 ## Project layout
 ```
