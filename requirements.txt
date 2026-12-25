@@ -1,0 +1,11 @@
+# everything needed to run the notebooks, tests and API locally
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+fastapi
+uvicorn[standard]
+httpx
+pytest
+jupyter

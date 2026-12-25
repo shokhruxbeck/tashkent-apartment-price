@@ -1,0 +1,63 @@
+{
+  "trained_at": "2026-12-25T13:29:40+00:00",
+  "n_train": 8140,
+  "n_test": 2036,
+  "data_source": "real listings",
+  "uzs_per_usd": 12070,
+  "features": [
+    "area_m2",
+    "rooms",
+    "floor",
+    "floors_total",
+    "floor_ratio",
+    "is_first",
+    "is_last",
+    "area_per_room",
+    "district",
+    "building_type",
+    "renovation"
+  ],
+  "categories": {
+    "district": [
+      "Almazar",
+      "Bektemir",
+      "Chilanzar",
+      "Mirabad",
+      "Mirzo-Ulugbek",
+      "Sergeli",
+      "Shaykhantakhur",
+      "Uchtepa",
+      "Yakkasaray",
+      "Yashnobod",
+      "Yunusabad"
+    ],
+    "building_type": [
+      "new",
+      "secondary"
+    ],
+    "renovation": [
+      "needs_repair",
+      "unfinished",
+      "average",
+      "good",
+      "designer",
+      "unknown"
+    ]
+  },
+  "sklearn": "1.9.1",
+  "metrics": {
+    "baseline": {
+      "mae_usd": 32130.021536015178,
+      "mape_pct": 23.278081169389004,
+      "median_ape_pct": 18.21141423859263,
+      "r2": 0.5684459959673855
+    },
+    "model": {
+      "mae_usd": 20888.30710667435,
+      "mape_pct": 14.824042721163492,
+      "median_ape_pct": 10.475181173834905,
+      "r2": 0.790697666325999
+    },
+    "range_coverage_pct": 81.43418467583497
+  }
+}

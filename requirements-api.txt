@@ -1,0 +1,4 @@
+# web-service dependencies (model libraries are pinned in models/requirements-model.txt)
+fastapi
+uvicorn
+pydantic
